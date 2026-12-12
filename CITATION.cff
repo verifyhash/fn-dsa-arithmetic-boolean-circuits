@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these FALCON / FN-DSA Boolean circuits, please cite this release."
+title: "FALCON / NIST FIPS 206 FN-DSA (q=12289) Zero-NOT Boolean Circuits (18 Circuits: HalfModQ, CenteredModQ, SignNormSq, ModSqr, ModMul & CT/GS NTT)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/fn-dsa-arithmetic-boolean-circuits"

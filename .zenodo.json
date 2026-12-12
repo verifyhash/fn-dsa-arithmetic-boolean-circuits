@@ -1,0 +1,23 @@
+{
+  "title": "FALCON / NIST FIPS 206 FN-DSA (q=12289) Zero-NOT Boolean Circuits (18 Circuits: HalfModQ, CenteredModQ, SignNormSq, ModSqr, ModMul & CT/GS NTT)",
+  "upload_type": "software",
+  "description": "<p>Eighteen verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the core modular arithmetic, NTT/iNTT butterfly, centering, and squared-norm verification primitives of FALCON / NIST FIPS 206 FN-DSA (q = 12289 = 3*2^12 + 1). Includes exhaustively verified (12,289/12,289) HalfModQ (13A / AD=5, GD=7), CenteredModQ (28A / AD=5), SignNormSq (212A / AD=15), and dedicated-squarer ModSqr (362A / AD=22), plus ModAdd/ModSub (41A/39A / AD=6), signed-NAF Wallace ModMul (548A / AD=26, GD=61), Cooley-Tukey forward NTT butterfly (627A / AD=32), and Gentleman-Sande scaled inverse NTT butterfly (653A / AD=37).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "FALCON",
+    "FN-DSA",
+    "FIPS 206",
+    "Post-Quantum Cryptography",
+    "NTT",
+    "Boolean circuit",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,57 @@
+# FALCON / NIST FIPS 206 FN-DSA (q=12289) fndsa_half_modq_min_and - LSB-first little-endian fields
+# Basis: {AND, XOR, XNOR} (0 NOT gates, 0 dead gates)
+# Stats: Total=52, AND=13, XOR=39, XNOR=0, GD=37, AD=13
+Inputs: x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13
+Outputs: y0 y1 y2 y3 y4 y5 y6 y7 y8 y9 y10 y11 y12 y13
+XOR y0 x0 x1
+AND t0 x0 x1
+XOR t1 t0 x2
+AND t2 t0 t1
+XOR t3 t0 t2
+XOR t4 t3 x3
+AND t5 t3 t4
+XOR t6 t3 t5
+XOR t7 t6 x4
+AND t8 t6 t7
+XOR t9 t6 t8
+XOR t10 t9 x5
+AND t11 t9 t10
+XOR t12 t9 t11
+XOR t13 t12 x6
+AND t14 t12 t13
+XOR t15 t12 t14
+XOR t16 t15 x7
+AND t17 t15 t16
+XOR t18 t15 t17
+XOR t19 t18 x8
+AND t20 t18 t19
+XOR t21 t18 t20
+XOR t22 t21 x9
+AND t23 t21 t22
+XOR t24 t21 t23
+XOR t25 t24 x10
+AND t26 t24 t25
+XOR t27 t24 t26
+XOR t28 t27 x11
+AND t29 t27 t28
+XOR t30 t27 t29
+XOR t31 t30 x12
+XOR t32 t30 x0
+XOR y11 t31 x0
+AND t33 t31 t32
+XOR t34 t30 t33
+XOR t35 t34 x13
+XOR t36 t34 x0
+XOR y12 t35 x0
+AND t37 t35 t36
+XOR y13 t34 t37
+XOR y1 t0 x2
+XOR y2 t3 x3
+XOR y3 t6 x4
+XOR y4 t9 x5
+XOR y5 t12 x6
+XOR y6 t15 x7
+XOR y7 t18 x8
+XOR y8 t21 x9
+XOR y9 t24 x10
+XOR y10 t27 x11
